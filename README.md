@@ -36,7 +36,6 @@ Make sure you have **Node.js** runtime environment installed on your operating s
 
 ### 2. Install Project Dependencies
 Open your system terminal or command prompt inside the project directory and run the following command to download core node modules:
-```bash
 npm install express sqlite3
 3. Initialize the Local Server
 Boot up the Node.js backend engine by running your main server script configuration:
