@@ -1,0 +1,343 @@
+/* Universal Reset & Premium Typography */
+body { 
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+    margin: 0; 
+    padding: 120px 20px 100px 20px; /* Spacing for Header/Footer */
+    background: radial-gradient(circle at top left, #f8fafc 0%, #edf2f7 40%, #e2e8f0 100%);
+    position: relative;
+    overflow-x: hidden;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    color: #1e293b;
+    box-sizing: border-box;
+}
+
+/* Luxury Decorative Background Grid System */
+body::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-image: linear-gradient(rgba(15, 23, 42, 0.03) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(15, 23, 42, 0.03) 1px, transparent 1px);
+    background-size: 30px 30px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Centralized Glass/Card Container */
+.container { 
+    width: 100%;
+    max-width: 480px; 
+    background: #ffffff; 
+    padding: 40px; 
+    border-radius: 24px; /* Soft Luxury Corners */
+    box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.08), 0 0 0 1px rgba(15, 23, 42, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    position: relative;
+    z-index: 10;
+    backdrop-filter: blur(8px);
+}
+
+/* Typography Hierarchy */
+h2 { 
+    margin-top: 0;
+    color: #0f172a; 
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    margin-bottom: 24px;
+}
+
+h3 {
+    color: #475569;
+    margin-top: 35px;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid #edf2f7;
+    padding-bottom: 8px;
+}
+
+/* Professional Input Form Styling */
+.form-group { 
+    margin-bottom: 20px; 
+}
+
+label { 
+    display: block; 
+    margin-bottom: 6px; 
+    font-weight: 500; 
+    font-size: 13px;
+    color: #475569;
+}
+
+input[type="text"], input[type="number"], select, input[type="password"] { 
+    width: 100%; 
+    padding: 12px 14px; 
+    border: 1px solid #cbd5e1; 
+    border-radius: 12px; /* Balanced Curved Controls */
+    font-size: 15px;
+    color: #0f172a;
+    box-sizing: border-box;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    background-color: #f8fafc;
+}
+
+/* Corporate Focus State (Blue Glow Accent) */
+input:focus, select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.15);
+    outline: none;
+    background-color: #ffffff;
+}
+
+/* Primary High-Conversion Action Button */
+button { 
+    background: #0f172a; /* Sophisticated Sleek Black */
+    color: #ffffff; 
+    padding: 14px; 
+    border: none; 
+    border-radius: 12px; 
+    cursor: pointer; 
+    width: 100%; 
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+button:hover { 
+    background: #1e293b;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+}
+
+/* Logout Danger Control Button */
+.btn-danger {
+    background: #fee2e2;
+    color: #ef4444;
+    width: auto;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 8px;
+}
+.btn-danger:hover { 
+    background: #fca5a5; 
+    color: #991b1b;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Dynamic Dashboard List Architecture */
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 15px 0 0 0;
+}
+
+li { 
+    background: #ffffff; 
+    margin-bottom: 12px; 
+    padding: 16px; 
+    border-radius: 14px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    border: 1px solid #e2e8f0;
+    transition: all 0.2s ease;
+}
+
+li:hover {
+    border-color: #cbd5e1;
+    box-shadow: 0 10px 20px -10px rgba(15, 23, 42, 0.05);
+    transform: scale(1.01);
+}
+
+.expense-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.exp-title {
+    font-weight: 600;
+    color: #0f172a;
+    font-size: 15px;
+}
+
+.exp-meta {
+    font-size: 12px;
+    color: #64748b;
+}
+
+/* Category & Currency Decorative Tags */
+li strong {
+    color: #0f172a;
+    font-size: 15px;
+    background: #f1f5f9;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-weight: 700;
+}
+
+/* Minimal Trash Action Interface */
+.delete-btn {
+    background: transparent;
+    color: #94a3b8;
+    padding: 6px;
+    font-size: 14px;
+    width: auto;
+    transition: all 0.2s;
+    border-radius: 6px;
+}
+.delete-btn:hover {
+    background: #fee2e2;
+    color: #ef4444;
+    transform: scale(1.05);
+    box-shadow: none;
+}
+
+/* Modern Toast Notification Alerts */
+.error, .success { 
+    padding: 12px 16px;
+    border-radius: 12px;
+    margin-top: 20px; 
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid;
+    text-align: center;
+}
+.error { color: #991b1b; background-color: #fef2f2; border-color: #fca5a5; }
+.success { color: #166534; background-color: #f0fdf4; border-color: #86efac; }
+
+/* Aggregated Metrics Display Widget */
+.total { 
+    font-size: 15px; 
+    font-weight: 700; 
+    margin-top: 30px; 
+    padding: 20px;
+    background: #f0fdf4; /* Light success tint */
+    border: 1px solid #bbf7d0;
+    border-radius: 16px;
+    color: #166534; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+#totalAmount { 
+    font-size: 24px; 
+    font-weight: 800;
+    color: #15803d; 
+}
+
+/* Signup Redirect Link */
+p a {
+    color: #2563eb;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+p a:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+/* ==========================================
+   ADDED DESIGN MODULES (Strict Addition)
+   ========================================== */
+
+/* Modern Floating Header */
+.global-header {
+    position: fixed;
+    top: 0; left: 0; width: 100%;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+    padding: 16px 40px;
+    box-sizing: border-box;
+    z-index: 999;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo-text {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: #0f172a;
+}
+
+.accent-text {
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-status-badge {
+    font-size: 11px;
+    font-weight: 700;
+    color: #166534;
+    background: #f0fdf4;
+    padding: 6px 14px;
+    border-radius: 100px;
+    border: 1px solid #bbf7d0;
+}
+
+/* Modern Micro-Card Footer */
+.global-footer {
+    position: fixed;
+    bottom: 0; left: 0; width: 100%;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-top: 1px solid rgba(226, 232, 240, 0.8);
+    padding: 14px 40px;
+    box-sizing: border-box;
+    z-index: 999;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-copyright {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 500;
+    color: #64748b;
+}
+
+.footer-links {
+    display: flex;
+    gap: 8px;
+}
+
+.footer-tag {
+    font-size: 11px;
+    font-weight: 600;
+    color: #475569;
+    background: #f1f5f9;
+    padding: 4px 10px;
+    border-radius: 6px;
+}
