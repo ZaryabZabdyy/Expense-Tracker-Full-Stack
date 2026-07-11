@@ -38,3 +38,30 @@ Make sure you have **Node.js** runtime environment installed on your operating s
 Open your system terminal or command prompt inside the project directory and run the following command to download core node modules:
 ```bash
 npm install express sqlite3
+3. Initialize the Local Server
+Boot up the Node.js backend engine by running your main server script configuration:
+
+Bash
+node server.js
+4. Launch the Web Application
+Once the terminal successfully logs Connected to SQLite Database, launch your favorite web browser and copy-paste or open the following local host connection address:
+
+Plaintext
+http://localhost:5000
+📊 Database Schema Blueprint
+The background local workspace operates dynamically using two structurally connected relational models inside Expense-Tracker.db:
+
+Users Table: Stores absolute internal primary user parameters mapping registration data (User_ID, username, Password).
+
+Expenses Table: Tracks unique individual records with mapped parameters (Expense_ID, description, amount, category, created_at, User_ID) utilizing an integrated foreign key constraint linked to user accounts.
+
+###🔮 Upcoming Technical Enhancements
+Here are upcoming feature additions slated to release in future application optimization phases:
+
+* **Visual Data Analytics Charts:** Integrating interactive responsive pie charts and dynamic bar graphs to depict categorical monthly spending visually.
+* **Custom Date Range Filtering:** Adding granular filter inputs to query historical database items between custom dates.
+* **JWT Web Session Tokens:** Enhancing API route security layers using proper JSON Web Token authentication protocols.
+
+* **Currency Conversion Engine:** Adding dynamic toggle systems to view financial records interchangeably across diverse world currencies.
+
+
