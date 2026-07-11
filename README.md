@@ -56,7 +56,8 @@ The background local workspace operates dynamically using two structurally conne
 
 * **Expenses Table:** Tracks unique individual records with mapped parameters (Expense_ID, description, amount, category, created_at, User_ID) utilizing an integrated foreign key constraint linked to user accounts.
 
-##🔮 Upcoming Technical Enhancements
+---
+## 🔮 Upcoming Technical Enhancements
 Here are upcoming feature additions slated to release in future application optimization phases:
 
 * **Visual Data Analytics Charts:** Integrating interactive responsive pie charts and dynamic bar graphs to depict categorical monthly spending visually.
